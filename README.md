@@ -91,5 +91,5 @@ These are the first three of a 10-module roadmap.
 
 ## Author
 
-**Cory**, Founder and Developer
+**Synia**, Founder and Developer
 <!-- CONFIRM: add your last name, LinkedIn and demo link. -->
